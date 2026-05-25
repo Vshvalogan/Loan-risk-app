@@ -1,0 +1,19 @@
+meta {
+  name: Trigger Analysis
+  type: http
+  seq: 3
+}
+
+post {
+  url: POST http://localhost:8080/api/batches/:batchId/analyze
+  body: none
+  auth: inherit
+}
+
+params:path {
+  batchId: 7d2d1b62-a7fa-40c4-9ab5-8c0d1a7fdce7
+}
+
+settings {
+  encodeUrl: true
+}

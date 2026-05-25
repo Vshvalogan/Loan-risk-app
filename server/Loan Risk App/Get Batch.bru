@@ -1,0 +1,19 @@
+meta {
+  name: Get Batch
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:8080/api/batches/:batchId
+  body: none
+  auth: inherit
+}
+
+params:path {
+  batchId: 7d2d1b62-a7fa-40c4-9ab5-8c0d1a7fdce7
+}
+
+settings {
+  encodeUrl: true
+}
